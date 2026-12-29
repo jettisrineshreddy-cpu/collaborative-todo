@@ -8,24 +8,27 @@ def show_menu():
     print("4. Complete Task")
     print("5. Exit")
 
+def view_tasks():
+    if not tasks:
+        print("\nNo tasks available.")
+    else:
+        print("\n===== YOUR TASKS =====")
+        for index, task in enumerate(tasks, start=1):
+            status = "Completed" if task["completed"] else "Pending"
+            print(f"{index}. {task['task']} - {status}")
+
 def main():
     while True:
         show_menu()
         choice = input("Enter your choice: ")
 
-        if choice == "1":
-            print("Add feature coming soon")
-        elif choice == "2":
-            print("View feature coming soon")
-        elif choice == "3":
-            print("Delete feature coming soon")
-        elif choice == "4":
-            print("Complete feature coming soon")
+        if choice == "2":
+            view_tasks()
         elif choice == "5":
             print("Goodbye!")
             break
         else:
-            print("Invalid choice")
+            print("Feature not available yet.")
 
 if __name__ == "__main__":
     main()
