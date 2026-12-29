@@ -22,7 +22,7 @@ def main():
         show_menu()
         choice = input("Enter your choice: ")
 
-        if choice == "2":
+        if choice == "99":
             view_tasks()
         elif choice == "5":
             print("Goodbye!")
